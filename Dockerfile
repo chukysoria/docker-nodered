@@ -28,7 +28,7 @@ RUN \
         build-base=0.5-r4 \
         linux-headers=7.2.1-r0 \
         py3-pip=26.2.1-r1 \
-        python3-dev=3.14.10-r2 \
+        python3-dev=3.14.10-r1 \
     \
     && apk add --no-cache \
         git=2.56.1-r0 \
