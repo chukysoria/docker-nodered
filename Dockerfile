@@ -26,16 +26,16 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 RUN \
     apk add --no-cache --virtual .build-dependencies \
         build-base=0.5-r4 \
-        linux-headers=7.0.0-r1 \
-        py3-pip=26.1.2-r1 \
+        linux-headers=7.2.1-r0 \
+        py3-pip=26.2.1-r1 \
         python3-dev=3.14.10-r2 \
     \
     && apk add --no-cache \
-        git=2.54.1-r0 \
-        icu-data-full=78.1-r0 \
+        git=2.56.1-r0 \
+        icu-data-full=78.3-r0 \
         nodejs=24.22.3-r0 \
         npm=11.12.1-r0 \
-        openssh-client-default=10.3_p1-r2 \
+        openssh-client-default=10.6_p2-r0 \
     \
     && npm install \
         --no-audit \
