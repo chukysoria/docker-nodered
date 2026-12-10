@@ -33,7 +33,7 @@ RUN \
     && apk add --no-cache \
         git=2.56.1-r0 \
         icu-data-full=78.3-r0 \
-        nodejs=26.13.1-r1 \
+        nodejs=26.15.0-r1 \
         npm=12.2.3-r0 \
         openssh-client-default=10.6_p2-r0 \
     \
